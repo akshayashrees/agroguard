@@ -181,6 +181,7 @@ AgroGuard/
 B.Tech CSE — Vellore Institute of Technology, Vellore
 
 [LinkedIn (Apoorvan)](https://linkedin.com/in/apoorvan-a-947436258) · [GitHub](https://github.com/apoorvan10)
+[LinkedIn (Akshaya Shree S)](https://www.linkedin.com/in/akshaya-shree/) . [GitHub](https://github.com/akshayashrees)
 
 ---
 
